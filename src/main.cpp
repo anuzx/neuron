@@ -5,21 +5,21 @@ using namespace std;
 
 int main() {
 
-  float input = 7;
-  float weight = 100;
+float input = 7;
+float weight = 100;
 
-  //{input, output}
+//{input, output}
 vector<vector<int>> training_data = { 
-      {1, 9},
-      {2, 18},
-      {3, 27},
-      {4, 36},
-      {5, 45},
-      {6, 54},
+      {1, 5},
+      {2, 10},
+      {3, 15},
+      {4, 20},
+      {5, 25},
+      {6, 30},
   };
 
   float learning_rate = 0.001;
-  int epoch = 200;
+  int epoch = 100;
 
   // training loop
   for (int i = 0; i < epoch; i++) {
